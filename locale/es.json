@@ -1,0 +1,1 @@
+{"meta":{"title":"Preguntar a mis archivos (RAG)","description":"Indexa una carpeta de documentos con embeddings NVIDIA Nemotron y responde preguntas desde ellos, citando el archivo de origen. Solo host para Android: no requiere canvas web ni renderer DOM."}}
