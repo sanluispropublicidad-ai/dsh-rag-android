@@ -1,0 +1,4 @@
+- insert:
+    - id: rag-android
+      name: '@local/dsh-rag-android'
+      config: {}
