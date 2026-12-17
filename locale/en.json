@@ -1,0 +1,1 @@
+{"meta":{"title":"Ask your files (RAG)","description":"Indexes a folder of documents with NVIDIA Nemotron embeddings and answers questions from them, citing the source file. Host-only for Android: no web canvas or DOM renderer is required."}}
